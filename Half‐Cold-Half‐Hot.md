@@ -20,7 +20,7 @@ Dash forwards and set enemies alight. Gain slow falling temporarily after a succ
 While Ability 5 is active: Kick forwards and strike an opponent with a fist of ice, freezing them. Upon a successful attack, release a large, freezing shockwave that applies Gravestone Core's freezing effect.
 
 ### 5. Flashfire Fist: Phosphor
-Activate to enhance all prior abilities. You also gain faster attack speed and movement speed. You are immune to freezing and fire damage / effects while active.
+Activate to enhance all prior abilities. You also gain faster attack speed and movement speed. You are immune to freezing and fire damage / effects while active. Gain flight whilst active.
 
 ## Armour Buff:
 
