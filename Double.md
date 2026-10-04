@@ -1,4 +1,4 @@
-# Quirk: Elasticity
+# Quirk: Double
 <img width="668" height="244" alt="image" src="https://github.com/user-attachments/assets/95b82fab-7f1b-459b-948b-ac331c8fc0ad" />
 <img width="668" height="244" alt="image" src="https://github.com/user-attachments/assets/c716c6c4-28e7-4956-81c3-1fd073ef7cfe" />
 
