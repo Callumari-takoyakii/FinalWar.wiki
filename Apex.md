@@ -28,7 +28,10 @@ Not effected by Erasure.
 ## Armour Buff:
 
 ### Symbol of Fear Armour:
-Wear the full set of the Symbol of Fear armour (Cape and leggings) for increased attack damage and speed.
+Wear the full set of the Symbol of Fear armour (Cape and leggings) for increased attack damage.
+
+### Liberated Armour:
+Wear the full set of Liberated armour for increased speed.
 
 ## Attributes:
 
