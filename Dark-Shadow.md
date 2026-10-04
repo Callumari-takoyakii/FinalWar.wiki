@@ -12,7 +12,7 @@ Allow Dark Shadow to carry you, enabling flight.
 Send Dark Shadow out in the aim direction.
 
 ### 3. Seething Shadow Born of the Gloaming
-Slash forward in front of you using Dark Shadow's claws.
+Slash forward in front of you using Dark Shadow's claws, sending out two slashing projectiles and dealing up-close damage to entities in front of you.
 
 ### 4. Jet-Black Shadow Shield
 Summon Dark Shadow in front of you, protecting you from attacks. You cannot use other abilities whilst active.
