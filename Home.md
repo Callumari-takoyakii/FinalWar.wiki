@@ -21,4 +21,4 @@ Callumari:
 - Decay
 - Double
 
-+ (If there's time) Copy and Transform
++ (If there's time) Copy, Transform, Zero Gravity and Explosion.
