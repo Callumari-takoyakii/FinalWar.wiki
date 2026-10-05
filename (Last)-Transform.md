@@ -59,3 +59,8 @@ Wear the Duffle Coat for faster movement speed and slightly shorter cooldowns on
 
 ### Speed:
 Unlock up to 3 levels of increased speed with levels of experience.
+
+### Note:
+The following Quirks have increased stats when transformed (strength, time limit, speed, etc):
+- Frog
+- Double
