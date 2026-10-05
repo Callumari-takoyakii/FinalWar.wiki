@@ -20,3 +20,5 @@ Callumari:
 - Manifest
 - Decay
 - Double
+
++ (If there's time) Copy and Transform
