@@ -9,11 +9,15 @@
 ### 1. All 5 Fingers
 Toggle on / off to apply the Decay effect to any entity you touch. However, every second this is active you have a chance to contract decay from extended use.
 
-### 2. Earth Destruction
-Decay the area ahead of you, breaking apart the ground while dealing aoe tick damage to any entity on blocks.
+### 2. Collapse Hand
+Lunge forwards. If there is a block within reach following the lunge:
+- Damage all grounded enemies (within range) once and apply Decay to them.
+- Break apart connected blocks.
 
-### 3. Shatter
-Break apart the area beneath you, dealing aoe tick damage to entities on blocks while destroying them slowly.
+### 3. Earth Destruction
+Leap up into the air. If there is a block within reach following the leap:
+- Create a large-scale radius that deals tick damage to grounded enemies overtime, whilst applying Decay.
+- Break apart connected blocks.
 
 ### 4. Collapse Hand
 Grab a target by the neck, dealing damage while you choke them. Throw them away a little after while applying Decay to them.
