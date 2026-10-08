@@ -6,7 +6,7 @@
 ## Abilities:
 
 ### 1. Invisibility
-Toggle on / off to enable Invisibility. Any players close to you while this is active have a subtle screen overlay, but no way of telling where you are.
+Toggle on / off to enable Invisibility.
 
 ### 2. Shimmering Wall
 Create a wall of light that refracts any projectiles that haven't been fired from you. Any entity that isn't you takes damage and gets set on fire when inside / moving through the wall. Shift to change the direction of the wall (Straight forward or shielding).
