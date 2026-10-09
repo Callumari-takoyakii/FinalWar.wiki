@@ -1,7 +1,7 @@
 # Quirk: Bloodcurdle
 <img width="825" height="413" alt="image" src="https://github.com/user-attachments/assets/486972e7-1752-4308-a626-807e08522d3e" />
 
-(Banner from My Hero Ultra Rumble)
+(Banner from MHA)
 
 ## Abilities:
 
