@@ -22,7 +22,9 @@ Open a second inventory that doesn't drop on death.
 - Shift and use while looking at a player to request to store them. Players stored this way heal overtime. This is especially useful for carrying other nomu.
 
 ### 4. Super Regeneration
-Dash forwards by creating an air trampoline at your feet. Upon impacting an entity you ricochet around the surrounding area whilst damaging things you come into contact with. You have no control over the ricochet.
+Toggle on / off to greatly enhance regeneration and armour, but restricting the mainhand and offhand slots.
+- While this decreases overtime, you can add to the timer by damaging enemies.
+- While this is active, you are unable to regenerate when in ticking high damage sources like lava.
 
 ### 5. Split-Second Survival
 When at low health, remove and throw your head away from your body.
