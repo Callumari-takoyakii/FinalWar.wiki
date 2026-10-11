@@ -41,7 +41,7 @@ Shoot out tape around you in a web, applying Sticky Hold III to all entities wit
 ## Armour Buff:
 
 ### Cellophane Armour:
-Wear the full set of the Cellophane armour for faster movement speed and damage dealt. You also gain a 75% fall damage reduction
+Wear the full set of the Cellophane armour for faster movement speed and damage dealt. You also gain a 75% fall damage reduction.
 
 ## Attributes:
 
