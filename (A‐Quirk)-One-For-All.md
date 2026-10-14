@@ -84,3 +84,12 @@ Wear the Entrusted Hopes Chestplate for increased ability damage, faster ability
 
 ### Health:
 Unlock up to 3 levels of increased health with levels of experience. (5 additional hearts)
+
+### Fourth's Danger Sense:
+You have a very low chance to nullify damage taken. Has a cooldown.
+- 10% chance to nullify projectile damage.
+- 0.1% chance to nullify one hit of damage.
+
+### Seventh's Float:
+You are able to move freely (vertically) in the air, but you cannot move side-to-side.
+- Combine with Ability 4 to propel yourself while Floating.
