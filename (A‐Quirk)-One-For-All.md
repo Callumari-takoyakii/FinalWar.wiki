@@ -32,38 +32,53 @@ Shoot out a tendril of energy ahead of you, allowing you to grapple onto and swi
 - Blackwhip will latch onto the block you're aimming at, and then you swing based on the movement input (S = backwards swing), similar to spiderman, but once you latch on, you don't need to aim at the block, allowing you to aim at something else while swinging. (Spiderman-esque)
 - (Blackchain)If Fa-Jin is charged, it becomes Blackchain and you swing further.
 - (Aimed at an entity) Blackwhip latches onto entities and drags them in toward you, while Blackchain tosses them into the air and then slams them back down.
-- Use while crouching to latch onto a block or entity, but without the swing, drag or toss, instead binding an entity if you aim at one. You cannot move while doing this.
-- You can latch onto up to 2 different things while crouching, allowing you to form a makeshift sling-shot. (See Manchester Smash)
 
-### 5. Carnage
-Reinforce your muscles and bones with Blackwhip, enhancing your strength and giving you a slight damage reduction.
-- Damage reduction increases with less health.
-- 
+### 5. Delaware Smash: Airforce
+Throw a punch ahead of you, propelling a shockwave in the aim direction.
+- Charge-up and the projectile are sped up when in Gearshift.
+- Enemies hit are briefly stunned, allowing for quick follow-ups.
+- You cannot use other abilities during or shortly after, with the exception of Ability 4. (Combo 5 into 4)
+- Gearshift, Fa-Jin, or any other active powers are not turned off during or after use.
 
 ### 6. Detroit Smash / Detroit Smash Quintuple
-Dash and punch forwards. Create an aoe during charge-up.
-While in Gear 5: Leap up into the air and crash down, sending out 5 shockwaves.
+Dash and punch forwards, dealing single-target damage.
+- You deal a little aoe during charge-up despite the final hit being single-target.
+- Hit a wall / block to create a weak aoe rather than single-target damage.
+- The final punch only works if you hit a block or entity, allowing you to keep momentum after use.
+- You have 2 charges, though dealing damage with this ability takes 2, and movement takes 1.
+<img width="272" height="148" alt="image" src="https://github.com/user-attachments/assets/780ee685-a9ce-4d91-8c98-f787e28c5a99" />
+
+- Use while in Gear 5 to leap up vertically instead and slam down into the ground, creating 5 aoe rings, one after the other from your impact.
+<img width="272" height="148" alt="image" src="https://github.com/user-attachments/assets/4ba23a5f-af10-4ec3-84e6-a7a5417a8e09" />
 
 ### 7. Manchester Smash / Faux 100% Manchester Smash
-Grapple onto 2 objects with Blackwhip and fling yourself forward, kicking enemies in the way.
-While Fa-Jin charged: Deal increased damage, move faster and travel further.
+Jump up a little and bring down your heel to deliver an axe kick to your opponent.
+- Deals greater damage to the target and makes an aoe shockwave.
+- Deals more damage to enemies wearing armour than unarmoured enemies.
+<img width="272" height="148" alt="image" src="https://github.com/user-attachments/assets/0e8fbcf8-c123-4f14-9d15-34634b13254f" />
 
-### 8. Wyoming Smash / Faux 100% Wyoming Smash
-Spike an opponent in front of you, sending them into the ground and then launching them upwards.
-While Fa-Jin charged: Deal increased damage and send them higher.
+- (Faux 100% Manchester Smash - Requires Fa-Jin and Blackwhip/Blackchain to be active):
+- Cancel your Blackwhip/Blackchain swing and instead grapple onto two blocks like a slingshot. (Fails if you can't grapple.)
+- While your slingshot is active, you can hold your backwards key (S) to charge and launch yourself further.
+- Release the key to launch yourself, dealing damage to any enemy to come into contact with during the launch. Colliding with an enemy doesn't stop your momentum.
+<img width="272" height="148" alt="image" src="https://github.com/user-attachments/assets/48c619a5-6901-475d-bc04-e2920039ea43" />
 
-### 9. New Hampshire Smash / Faux 100% New Hampshire Smash
-Throw a punch forwards, sending you backwards.
-While Fa-Jin is charged: Deal increased damage and move faster.
-
-### 10. One For All: Rising
-Dash forward in the aim direction and uppercut enemies. All other abilities are unusable while on cooldown.
-While below half health: Deal increased damage, go further and gain super-armour while dashing.
+### 8. One For All: Rising
+Dash forward in the aim direction and deliver an uppercut to your opponent.
+- You can damage resistance that scales with lower health during the dash and uppercut.
+- You cannot be interrupted while dashing or uppercutting if at 4 hearts or below.
+- Deals single-target damage.
+- Sends the opponent flying after the final hit.
 
 ## Armour Buff:
 
 ### Greatest Hero Armour:
 Wear the full set of the Greatest Hero armour for faster movement speed, attack damage and immunity to fall damage.
+- The armour's texture gets increasingly worn with lower health or armour durability.
+- The texture goes back to normal when the wearer is full health or the armour has enough durability.
+
+### Entrusted Hopes Chestplate:
+Wear the Entrusted Hopes Chestplate for increased ability damage, faster ability speed and a large buff to Ability 8, One For All: Rising.
 
 ## Attributes:
 
