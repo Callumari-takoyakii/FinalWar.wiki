@@ -13,10 +13,11 @@ Create a portal where you aim, and another in front of you that any entity can u
 Open a gui screen. From there you're able to select which dimension you'd like to create a portal too. This portal cannot be forcibly shut and lasts up to 2 minutes. Any entity can use this.
 - You can only create gates to dimensions you've travelled to previously. (e.g. you must get the "We need to go deeper" advancement to unlock the Nether) 
 
-### 3. Dark Matter
-Create a portal around the middle of an entity you look at, dealing damage to them. Has a long distance, but damage dealt decreases with further distances.
-- Deals impact damage and then weak tick damage for a bit after.
-- You cannot apply Dark Matter to more than one target at any given time.
+### 3. Dark Mist
+Create multiple Warp Gates around the entity you look at.
+- Press + Look at an entity to mark them, creating the portals around them.
+- Press again to punch through the portals, damaging them. (Up to 4 times)
+- Sneak + Press after marking an entity to Warp behind them instead.
 
 ### 4. Haunting Mist
 Cloak yourself in shadowy mist, allowing you to fly slowly and gain a slight reduction to damage taken. You're also invisible in dark spaces, except for glowing yellow eyes and sounds.
