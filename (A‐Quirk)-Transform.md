@@ -1,4 +1,4 @@
-# Quirk: Elasticity
+# Quirk: Transform
 <img width="668" height="244" alt="image" src="https://github.com/user-attachments/assets/21f212ad-90cb-4465-b3c3-4bee95920489" />
 <img width="668" height="244" alt="image" src="https://github.com/user-attachments/assets/b577c334-0699-4301-9f34-9f794fc89320" />
 
@@ -63,4 +63,38 @@ Unlock up to 3 levels of increased speed with levels of experience.
 ### Note:
 The following Quirks have increased stats when transformed (strength, time limit, speed, etc):
 - Frog
-- Double
+- Zero Gravity
+
+# Transformed Quirk Bonuses:
+
+Transforming into the Quirks below changes their movesets.
+
+## Double
+
+### Note:
+On the death of the user, all doubles will break after 5 seconds no matter when they were made. (Can't leave clones behind)
+
+### 1. Double Trouble
+Fling yourself forwards, creating a Double where you just stood.
+- Deals damage on start-up and also damages enemies you come into contact with.
+
+### 2. Mud Imitation
+Create a double from your hands that fights along side you.
+- The double has the same attributes as a player, with slightly more damage, (Iron sword) but has 2/4 of the health (10 hearts).
+
+### 3. Help Duplicate
+Fling a double ahead of you which heals you overtime when close.
+- The double is completely passive and has 20 hearts. (Same as a player)
+
+### 4. Sad Man's Death Parade
+Create multiple mud imitations around you, with the individual health of each lowering with each wave.
+- The first few waves of doubles each have Splitting, with a chance to make more mud imitations, but each created imitation from the effect has much less health and doesn't have the effect.
+- Doubles created from this move have more health, doubles created from Splitting also have the effect further down the chain and there is a higher chance for doubles to form from Splitting.
+
+### 5. Infinite Doubles
+Use with any blood vial in your inventory to create doubles from that blood.
+- Doubles created this way have a 50% chance to possess the Quirk corresponding to the player the blood was drained from.
+- Has a very little cooldown.
+- Each clone has less health, and each double created drains 20% of a blood vial's total.
+- You can make 5 doubles per vial, each one having less health than the first. The first also has a higher chance to have a Quirk, but this decreases with creation.
+- Like bows, prioritises nearest vials.
