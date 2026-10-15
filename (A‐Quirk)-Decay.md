@@ -1,4 +1,4 @@
-# Quirk: Elasticity
+# Quirk: Decay
 <img width="668" height="244" alt="image" src="https://github.com/user-attachments/assets/2fda71e9-80be-4295-8d04-f2cf5acd1ad0" />
 <img width="668" height="244" alt="image" src="https://github.com/user-attachments/assets/5c0ec413-ae45-4f3c-850f-5fb3488e66b6" />
 
@@ -43,4 +43,3 @@ Unlock up to 3 levels of increased speed with levels of experience.
 
 ### Decay:
 You're immune to the spread of Decay, but not the effect itself.
-
