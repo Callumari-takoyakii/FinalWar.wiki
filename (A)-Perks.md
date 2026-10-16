@@ -14,7 +14,7 @@ There will be two slots for the player to equip perks. Players cannot equip two 
 - Acts as an automatic totem with a lengthy cooldown.
 - Heals much less than a regular totem, but provides the user with temporarily boosted strength and speed in return.
 
-### Magician
+### Magician's Choice
 - Allows you to break any item in return for experience.
 - Has a long cooldown, increasing depending on the item compressed.
 - Rarer items grant more experience.
