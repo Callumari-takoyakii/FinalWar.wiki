@@ -15,16 +15,21 @@ Increase your movement and attack speeds with the power of the Second's Quirk, G
 - (Overdrive) When you're in Gear 5, replace your dash with a lock-on to the entity you aim at. Once you're close up, hit them in the back with a Detroit Smash.
 - You are burnt out and your speed is inhibited for a time after you run out of Gearshift.
 - Overdrive drains your Gearshift time faster.
+<img width="272" height="148" alt="image" src="https://github.com/user-attachments/assets/f47a98c5-9d41-4cfe-9f05-2bf4ecf280f3" />
+<img width="320" height="180" alt="Transmission_29" src="https://github.com/user-attachments/assets/e1d16221-47a2-43bb-b8a7-1efd80b382c8" />
+<img width="272" height="148" alt="image" src="https://github.com/user-attachments/assets/879185c4-8cf4-4322-98b8-3c27316c3824" />
 
 ### 2. Third: Fa-Jin
 Press once to crouch repeatedly, charging and storing energy in your legs to increase your jump power.
 - Changes Smashes and Blackwhip.
+<img width="200" height="136" alt="image" src="https://github.com/user-attachments/assets/1a30df1f-e508-4512-8ed8-2a1d6adf49ec" />
 
 ### 3. Sixth: Smoke Screen
 Create a cloud of purple smoke around you, obscuring you from enemies.
 - When you press, there is a 70% chance that any mob chasing you will give up. (With the exception of endermen)
 - After you press, no hostile mobs will be aggressive / chase you so long as you remain in the Smoke Screen.
 - Use with Fa-Jin stored to increase how long the smoke has before it dissipates.
+<img width="200" height="136" alt="image" src="https://github.com/user-attachments/assets/ff71eb82-b776-4a4b-8f85-237059d7a91d" />
 
 ### 4. Blackwhip / Blackchain / Blackchain Smash
 Shoot out a tendril of energy ahead of you, allowing you to grapple onto and swing off blocks.
@@ -32,6 +37,9 @@ Shoot out a tendril of energy ahead of you, allowing you to grapple onto and swi
 - Blackwhip will latch onto the block you're aimming at, and then you swing based on the movement input (S = backwards swing), similar to spiderman, but once you latch on, you don't need to aim at the block, allowing you to aim at something else while swinging. (Spiderman-esque)
 - (Blackchain)If Fa-Jin is charged, it becomes Blackchain and you swing further.
 - (Aimed at an entity) Blackwhip latches onto entities and drags them in toward you, while Blackchain tosses them into the air and then slams them back down.
+<img width="272" height="148" alt="image" src="https://github.com/user-attachments/assets/bea0b112-5c6b-4efc-8f7c-87d302c47141" />
+<img width="272" height="148" alt="image" src="https://github.com/user-attachments/assets/6ce729b4-f2d4-495b-9b13-c4bb55cdd8a1" />
+<img width="272" height="148" alt="image" src="https://github.com/user-attachments/assets/bf0b265d-e62a-42ab-b718-61683d06ecab" />
 
 ### 5. Delaware Smash: Airforce
 Throw a punch ahead of you, propelling a shockwave in the aim direction.
@@ -39,6 +47,7 @@ Throw a punch ahead of you, propelling a shockwave in the aim direction.
 - Enemies hit are briefly stunned, allowing for quick follow-ups.
 - You cannot use other abilities during or shortly after, with the exception of Ability 4. (Combo 5 into 4)
 - Gearshift, Fa-Jin, or any other active powers are not turned off during or after use.
+<img width="272" height="148" alt="image" src="https://github.com/user-attachments/assets/d33a85a7-c96d-44d4-99f5-6c6687de33a9" />
 
 ### 6. Detroit Smash / Detroit Smash Quintuple
 Dash and punch forwards, dealing single-target damage.
@@ -55,7 +64,7 @@ Dash and punch forwards, dealing single-target damage.
 Jump up a little and bring down your heel to deliver an axe kick to your opponent.
 - Deals greater damage to the target and makes an aoe shockwave.
 - Deals more damage to enemies wearing armour than unarmoured enemies.
-<img width="272" height="148" alt="image" src="https://github.com/user-attachments/assets/0e8fbcf8-c123-4f14-9d15-34634b13254f" />
+<img width="272" height="148" alt="image" src="https://github.com/user-attachments/assets/d42982a0-ccaa-4d5e-81d3-14217a958450" />
 
 - (Faux 100% Manchester Smash - Requires Fa-Jin and Blackwhip/Blackchain to be active):
 - Cancel your Blackwhip/Blackchain swing and instead grapple onto two blocks like a slingshot. (Fails if you can't grapple.)
@@ -69,6 +78,7 @@ Dash forward in the aim direction and deliver an uppercut to your opponent.
 - You cannot be interrupted while dashing or uppercutting if at 4 hearts or below.
 - Deals single-target damage.
 - Sends the opponent flying after the final hit.
+<img width="272" height="148" alt="image" src="https://github.com/user-attachments/assets/b55be67f-75e6-4e06-9d16-e5b5f84eac6e" />
 
 ## Armour Buff:
 
