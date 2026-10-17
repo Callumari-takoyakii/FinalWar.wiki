@@ -5,11 +5,16 @@
 
 ## Abilities:
 
+### Note:
+You cannot use any abilities in extremely dark areas.
+
 ### 1. Invisibility
-Toggle on / off to enable Invisibility.
+Toggle on to enable Invisibility.
 
 ### 2. Shimmering Wall
-Create a wall of light that refracts any projectiles that haven't been fired from you. Any entity that isn't you takes damage and gets set on fire when inside / moving through the wall. Shift to change the direction of the wall (Straight forward or shielding).
+Create a wall of light that repels any projectiles that haven't been fired from you.
+- Any entity that isn't you takes damage and gets set on fire when inside / moving through the wall.
+- Shift to change the direction of the wall (Straight forward or shielding).
 
 ### 3. Warp Refraction
 Warp nearby light, blinding enemies from consecutive hits from the projectile.
@@ -18,12 +23,13 @@ Warp nearby light, blinding enemies from consecutive hits from the projectile.
 Dash forwards, blinding enemies very close to you during start-up or finish for a short time.
 
 ### 5. Kaleidoscope
-Jump up, producing multiple waves of bright light which blind enemies. You cannot move while active and are stuck in the air, but your position / the centre of the aoe is obscured.
+Jump up, producing multiple waves of bright light which blind enemies.
+- You cannot move while active and are stuck in the air, but your position / the centre of the aoe is obscured if you are invisible.
 
 ## Armour Buff:
 
-### Minimal Armour:
-Wear the full set of the Minimal armour for complete resistance to fall damage and increased defence.
+### Refraction Armour:
+Wear the full set of the Refraction armour for complete resistance to fall damage and increased defence.
 
 ### Note:
 - Each armour piece aside from the Minimal Armour you wear decreases speed by a little bit.
@@ -33,4 +39,3 @@ Wear the full set of the Minimal armour for complete resistance to fall damage a
 
 ### Speed:
 Unlock up to 3 levels of increased speed with levels of experience.
-
