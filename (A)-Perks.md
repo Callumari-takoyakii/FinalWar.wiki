@@ -76,7 +76,7 @@ There will be two slots for the player to equip perks. Players cannot equip two 
 - For example, you have a chance to make 4 or 5 doors rather than 3.
 - You also run out of hunger slightly slower.
 
-### Logical
+### Logistics
 - You gain more hunger and saturation from food items.
 - Potions also last 25-50% longer depending on other variables.
 
