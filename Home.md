@@ -29,14 +29,14 @@
 - Compress: https://github.com/Callumari-takoyakii/FinalWar/wiki/(A%E2%80%90Quirk)-Compress
 - Double: https://github.com/Callumari-takoyakii/FinalWar/wiki/(A%E2%80%90Quirk)-Double
 - Nomu (Warp Gate): https://github.com/Callumari-takoyakii/FinalWar/wiki/(A%E2%80%90Quirk)-Nomu:-Warp-Gate
-- Rifle: 
+- Rifle: https://github.com/Callumari-takoyakii/FinalWar/wiki/(A%E2%80%90Quirk)-Rifle
 - Transform: https://github.com/Callumari-takoyakii/FinalWar/wiki/(A%E2%80%90Quirk)-Transform
 
 ### Heroes:
 
 - Creation: https://github.com/Callumari-takoyakii/FinalWar/wiki/(A%E2%80%90Quirk)-Creation
 - Explosion: https://github.com/Callumari-takoyakii/FinalWar/wiki/(A%E2%80%90Quirk)-Explosion
-- Frog:
+- Frog: https://github.com/Callumari-takoyakii/FinalWar/wiki/(A%E2%80%90Quirk)-Frog
 - New Order: https://github.com/Callumari-takoyakii/FinalWar/wiki/(A%E2%80%90Quirk)-New-Order
 - One For All: https://github.com/Callumari-takoyakii/FinalWar/wiki/(A%E2%80%90Quirk)-One-For-All
 - Tape: https://github.com/Callumari-takoyakii/FinalWar/wiki/(A%E2%80%90Quirk)-Tape
