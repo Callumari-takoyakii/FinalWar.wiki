@@ -5,48 +5,7 @@
 
 (Banner from My Hero Ultra Rumble)
 
-## **[BLUEFLAME]** Abilities:
-
-### 1. Blueflame: Flamethrower
-Hold to create a large burst of blue flame from your palms in a flamethrower-like fashion.
-- The flamethrower moves wildly.
-- You are damaged overtime while using it. Scales with the power of the flamethrower.
-- It starts weak but gains power from continuous use.
-
-### 2. Blueflame: Hellish Pillar
-Fire three flaming pillars from your body, setting targets alight and leaving trails of blue flame in their wake.
-- If they come into contact with a trap from Ability 1, it detonates the trap in a much larger explosion than a normal projectile.
-
-### 3. Blueflame: Inferno
-Stamp your foot onto the ground, creating a ring of blue fire.
-- You can move freely through the ring of flame, but all others are trapped inside.
-- Entities can go into the ring, but cannot leave until it dissipates.
-- Damages enemies on creation.
-- Blocks any outside projectile. Projectiles you shoot from inside pass through.
-- Dissipates faster with more entities inside. (Not counting yourself)
-
-### 4. Blueflame: Crazy Torch
-Set yourself alight, increasing your movement speed and attack damage.
-- You gain fire aspect while active.
-- Your health gets damaged whilst active.
-- On the final tick / when you turn it off, it creates a large explosion of blue flame.
-- The explosion sets off any trap within the radius, creating more explosions.
-- Won't kill you if you have the Undying Flame effect.
-
-### 5. Blueflame: Burn
-Create a small ring of blue flame around you and heal some of your health.
-- Acts like a totem.
-- Can only be used when 2 1/2 hearts or less.
-- Ring of fire is the same as Ability 3, but with more damage and much less range.
-- Has a long cooldown.
-- Gives you a damage and movement speed increase after use.
-- Use with any traps or a ring of fire nearby to explode them, creating large areas of blue flame.
-- Gives you the Undying Flame effect for a while after use.
-
-## **[FLAME OF DEATH]** Abilities:
-
-### Note:
-Get hit down to 1/2 a heart with the Undying Flame effect to self revive to full and change all your abilities to Flame of Death.
+## Abilities: WIP
 
 ### 1. Hell Minefield
 Bury your flame in the earth, sending it forward toward the opponent.
@@ -56,22 +15,28 @@ Bury your flame in the earth, sending it forward toward the opponent.
 - Must be on the ground to use.
 
 ### 2. Flashfire Fist: Hellspider
-Slash wildly to produce and shoot claws of blue flame.
-- The third hit will be larger and explode. (Left, right, both for a total of 3 projectiles)
-- Use whilst airborne to remain in the air.
+Slash wildly to produce and shoot claw marks of blue flame.
+- You have a total of 3 ammo for this ability.
+- The first ammo fires a slash to the right, the second slashes to the left instead.
+- The third is a combination of both, dealing double damage.
+- You can hold to use all 3.
+- You remain airborne while firing, and you can move slowly in the air.
+<img width="272" height="148" alt="image" src="https://github.com/user-attachments/assets/ce3f74e9-bb7a-40b8-9058-67a536e15193" />
 
 ### 3. Prominence Minefield
-Hold to enable a slow hovering state. (Palladium levitation)
+Hold to enable a slow hovering state where you can slowly move mid-air.
 - Release to crash-land (or wait out the timer, then automatically crash-land) into the ground.
 - This creates a large aoe that sets enemies alight, and causes geysers of blue flame to erupt in the effected area.
+- You also make a small aoe where you land, so enemies you land on take the damage from your impact and your explosion.
+- Charging / Holding increases the size of the aoe. The final aoe burns all flammable blocks within the radius. 
+<img width="272" height="148" alt="image" src="https://github.com/user-attachments/assets/be634b2d-db96-4f43-8bc7-192a3fd35d5f" />
 
 ### 4. Vanishing Jetburn
 Hold to charge blue flame in your right fist.
-- Release the key early to fire a blast of blue flame ahead of you.
-- Release later or on the last second to produce a much larger projectile of flame.
-- Hold to the last possible second to create such a large blast it explodes your right arm, making you drop whatever's in your mainhand slot.
-- After using the maximum, you cannot use your right arm for a while. (Your arm won't appear visually either)
-- Reset the loss of your right arm by using Rewind.
+- Release to dash forwards, throwing a fist of blue fire.
+- Charging / Holding increases the distance you travel, velocity, projectile size, damage and projectile speed.
+- You remain airborne while charging and can move around slowly in the air.
+<img width="272" height="148" alt="image" src="https://github.com/user-attachments/assets/c3955855-2b83-4adc-ac9a-886b989b058f" />
 
 ### 5. Flashfire Fist: Phosphor
 Push past your limits, forcibly using your Quirk at the cost of damage to your body.
